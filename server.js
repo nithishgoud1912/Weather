@@ -97,8 +97,6 @@ document.addEventListener('DOMContentLoaded', () => {
                 fetch(URL2)
                     .then(res => res.json())
                     .then(data2 => {
-                        console.log(data1);
-                        console.log(data2);
                         // display block
                         dby.style.display = 'block';
                         yesterday.style.display = 'block';
