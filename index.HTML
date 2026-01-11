@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather-Forecast</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="container">
+        <header class="header">
+            <div class="logo">
+                <h1 class="logo-text">Weather Forecast</h1>
+            </div>
+            <p class="subtitle">Your daily weather updates</p>
+        </header>
+
+        <section class="search-section">
+            <div class="search-box">
+                <svg class="search-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="40" height="40" color="#ffffff"
+                    fill="none" stroke="#ffffff" stroke-width="1.5" stroke-linecap="round">
+                    <path
+                        d="M7 18C5.17107 18.4117 4 19.0443 4 19.7537C4 20.9943 7.58172 22 12 22C16.4183 22 20 20.9943 20 19.7537C20 19.0443 18.8289 18.4117 17 18" />
+                    <path
+                        d="M14.5 9C14.5 10.3807 13.3807 11.5 12 11.5C10.6193 11.5 9.5 10.3807 9.5 9C9.5 7.61929 10.6193 6.5 12 6.5C13.3807 6.5 14.5 7.61929 14.5 9Z" />
+                    <path
+                        d="M13.2574 17.4936C12.9201 17.8184 12.4693 18 12.0002 18C11.531 18 11.0802 17.8184 10.7429 17.4936C7.6543 14.5008 3.51519 11.1575 5.53371 6.30373C6.6251 3.67932 9.24494 2 12.0002 2C14.7554 2 17.3752 3.67933 18.4666 6.30373C20.4826 11.1514 16.3536 14.5111 13.2574 17.4936Z" />
+                </svg>
+                <input type="text" class="search-input" placeholder="Enter city name..." value="">
+                <button class="search-btn">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="11" cy="11" r="8" />
+                        <path d="m21 21-4.3-4.3" />
+                    </svg>
+                </button>
+            </div>
+        </section>
+
+        <section class="city-header">
+            <h2 class="city-name">-</h2>
+            <p class="city-subtitle">-</p>
+        </section>
+
+        <!-- Weather Grid -->
+        <section class="weather-grid">
+
+            <article class="day-card day-before-yesterday">
+                <span class="day-label day-before-yesterday-label">-</span>
+                <span class="day-date day-before-yesterday-date">-</span>
+                <img class="day-before-yesterday-icon weather-icon" />
+                <span class="temp-main day-before-yesterday-temp-main">-</span>
+
+                <div class="temp-range">
+                    <span class="temp-low day-before-yesterday-temp-low">-</span>
+                    <span class="temp-divider">/</span>
+                    <span class="temp-high day-before-yesterday-temp-high">-</span>
+                </div>
+
+                <div class="weather-details">
+                    <div class="detail"><span class="day-before-yesterday-humidity text">-</span></div>
+                    <div class="detail"><span class="day-before-yesterday-wind text">-</span></div>
+                </div>
+            </article>
+
+            <article class="day-card yesterday">
+                <span class="day-label yesterday-label">-</span>
+                <span class="day-date yesterday-date">-</span>
+                <img class="yesterday-icon weather-icon" />
+                <span class="temp-main yesterday-temp-main">-</span>
+
+                <div class="temp-range">
+                    <span class="temp-low yesterday-temp-low">-</span>
+                    <span class="temp-divider">/</span>
+                    <span class="temp-high yesterday-temp-high">-</span>
+                </div>
+
+                <div class="weather-details">
+                    <div class="detail"><span class="yesterday-humidity text">-</span></div>
+                    <div class="detail"><span class="yesterday-wind text">-</span></div>
+                </div>
+            </article>
+
+            <article class="day-card day-card-today today">
+                <span class="today-badge">Today</span>
+                <span class="day-label today-label">-</span>
+                <span class="day-date today-date">-</span>
+                <img class="today-icon weather-icon" />
+                <span class="temp-main today-temp-main">-</span>
+
+                <div class="temp-range">
+                    <span class="temp-low today-temp-low">-</span>
+                    <span class="temp-divider">/</span>
+                    <span class="temp-high today-temp-high">-</span>
+                </div>
+
+                <div class="weather-details">
+                    <div class="detail"><span class="today-humidity text">-</span></div>
+                    <div class="detail"><span class="today-wind text">-</span></div>
+                </div>
+            </article>
+
+            <article class="day-card tomorrow">
+                <span class="day-label tomorrow-label">-</span>
+                <span class="day-date tomorrow-date">-</span>
+                <img class="tomorrow-icon weather-icon" />
+                <span class="temp-main tomorrow-temp-main">-</span>
+                <div class="temp-range">
+                    <span class="temp-low tomorrow-temp-low">-</span>
+                    <span class="temp-divider">/</span>
+                    <span class="temp-high tomorrow-temp-high">-</span>
+                </div>
+
+                <div class="weather-details">
+                    <div class="detail"><span class="tomorrow-humidity text">-</span></div>
+                    <div class="detail"><span class="tomorrow-wind text">-</span></div>
+                </div>
+            </article>
+
+            <article class="day-card day-after-tomorrow">
+                <span class="day-label day-after-tomorrow-label">-</span>
+                <span class="day-date day-after-tomorrow-date">-</span>
+                <img class="day-after-tomorrow-icon weather-icon" />
+                <span class="temp-main day-after-tomorrow-temp-main">-</span>
+                <div class="temp-range">
+                    <span class="temp-low day-after-tomorrow-temp-low">-</span>
+                    <span class="temp-divider">/</span>
+                    <span class="temp-high day-after-tomorrow-temp-high">-</span>
+                </div>
+
+                <div class="weather-details">
+                    <div class="detail"><span class="day-after-tomorrow-humidity text">-</span></div>
+                    <div class="detail"><span class="day-after-tomorrow-wind text">-</span></div>
+                </div>
+            </article>
+
+        </section>
+
+    </div>
+    <script src="server.js"></script>
+</body>
+</html>
